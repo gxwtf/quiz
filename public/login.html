@@ -3,7 +3,7 @@
 
 <head>
     <meta name="viewport" content="width=device-width,height=device-height,initial-scale=1,user-scalable=no">
-    <title>登录 - 答题系统</title>
+    <title>登录 - 广学答题系统</title>
     
     <style>
         body {
@@ -65,12 +65,12 @@
                 <span
                     style="background: white; position: relative; padding: 0 15px; color: #8c8c8c; font-size: 14px;">或通过以下方式登录</span>
             </div>
-            <button type="button" id="ssoBtn">使用单点登录（SSO）登录</button>
+            <button type="button" id="ssoBtn">使用广学账号登录</button>
         </form>
         <div id="errorMsg" class="error"></div>
         <p style="display: flex; justify-content: space-between; margin-top: 10px;">
-            <a href="https://account.example.com/recover?back=https://quiz.example.com" style="color: #1890ff; text-decoration: none;">忘记密码</a>
-            <a href="https://account.example.com/register?back=https://quiz.example.com"
+            <a href="https://account.gxwtf.cn/login" style="color: #1890ff; text-decoration: none;">忘记密码</a>
+            <a href="https://account.gxwtf.cn/register?back=https://quiz.gxwtf.cn"
                 style="color: #1890ff; text-decoration: none;">没有账号？点击注册</a>
         </p>
     </div>
@@ -117,7 +117,7 @@
             const params = new URLSearchParams(location.search);
             let back = '/';
             if (params.get('back')) back = params.get('back');
-            location.replace(`https://account.example.com/sso/login?system=${domain}&back=${back}`)
+            location.replace(`https://account.gxwtf.cn/sso/login?system=${domain}&back=${back}`)
             // location.replace(`http://${location.hostname}:3721/sso/login?system=${domain}&back=${back}`)
         })
     </script>

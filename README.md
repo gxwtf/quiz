@@ -1,4 +1,4 @@
-# 广学五题坊答题系统（Guangxue Quiz）
+# 广学答题系统（Guangxue Quiz）
 
 一个基于 Node.js + Express + MySQL 的在线答题系统，支持用户登录、答题、成绩统计和证书生成等功能。
 
